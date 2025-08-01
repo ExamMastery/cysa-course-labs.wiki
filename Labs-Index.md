@@ -5,8 +5,8 @@ Here’s the full list of labs included in this course. Each lab links to detail
 ---
 
 ### **1. Environment Setup**
-- [Install VirtualBox](Install-VirtualBox)
-- [Install Proxmox](Install-Proxmox)
+- [Install VirtualBox](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
+- [Install Proxmox](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
 - [Network Configuration Basics](Network-Config)
 
 ---

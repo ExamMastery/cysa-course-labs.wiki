@@ -13,6 +13,7 @@
 - [Lab Topology](Lab-Topology)
 
 **Labs**
+- [Labs Index](labsindex)
 - [Lab 1: Kali Linux Setup](Labs/Lab-1-Kali-Linux-Setup)
 - [Lab 2: pfSense Firewall](Labs/Lab-2-pfSense-Firewall)
 - [Lab 3: Vulnerability Scanning (OpenVAS)](Labs/Lab-3-Vulnerability-Scanning)

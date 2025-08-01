@@ -5,9 +5,7 @@
 - [Home](Home)
 - [Course Overview](Course-Overview)
 - [How to Use This Wiki](How-to-Use-This-Wiki)
-
-**Helpful Website Documentation Pages**
-[Documentation Page](edsfsf)
+- [Documentation Pages](edsfsf)
 
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)

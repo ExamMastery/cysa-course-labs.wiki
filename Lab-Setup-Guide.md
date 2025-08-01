@@ -15,6 +15,7 @@ We provide instructions for **VirtualBox** and **Proxmox** setups.
 
 ###  [Install VirtualBox](Install-VirtualBox)
 - Download: [VirtualBox.org](https://www.virtualbox.org)
+- [Watch Full Video on How to install Virtual Box](sfd)
 - Install VirtualBox Extension Pack
 - Configure **Host-Only Networking**
 
@@ -22,6 +23,7 @@ We provide instructions for **VirtualBox** and **Proxmox** setups.
 
 ###  [Install Proxmox](Install-Proxmox)
 - Download: [Proxmox.com](https://www.proxmox.com)
+- [Watch Full Video on How to install Proxmox](sfdd)
 - Install on bare metal or nested virtualization
 - Configure storage and networking
 

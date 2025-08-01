@@ -6,10 +6,15 @@ This is your **hub for all lab documentation, setup guides, and extra resources*
 ---
 
 ##  **What’s Inside**
+
 [Course Overview](Course-Overview)
+
 [Lab Setup Guide](Lab-Setup-Guide)
+
 [Security Tools Index](Security-Tools)
+
 [Labs Index](Labs-Index)
+
 [FAQ & Troubleshooting](FAQ)
 
 ---

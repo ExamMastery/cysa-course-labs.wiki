@@ -1,4 +1,4 @@
-# 🛡 CySA+ Hands-On Course Wiki
+#  CySA+ Hands-On Course Wiki
 
 Welcome to the **official Wiki** for the **CompTIA CySA+ (CS0-003) Hands-On Labs & Security Tools Course**.  
 This is your **hub for all lab documentation, setup guides, and extra resources**.

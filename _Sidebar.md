@@ -9,8 +9,7 @@
 
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
-- [VirtualBox Setup](VirtualBox-Setup)
-- [Proxmox Setup](Proxmox-Setup)
+- [Lab Setup](lab)
 - [Lab Topology](Lab-Topology)
 
 **Labs**

@@ -25,4 +25,4 @@
 
 **Additional**
 - [About the Author](About)
-- [License](License)
+- [License](https://github.com/ExamMastery/cysa-course-labs/blob/main/LICENSE)

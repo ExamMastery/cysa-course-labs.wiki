@@ -16,7 +16,7 @@
 - [Labs Index](labsindex)
 
 **Exam Resources**
-- [Youtube Full Playlist Course](asdfdsf)
+- [Youtube Full Course Playlist](asdfdsf)
 - [CompTIA CySA+ Objectives](https://partners.comptia.org/docs/default-source/resources/comptia-cysa-cs0-003-exam-objectives-2-0)
 - [Recommended Practice Questions](Practice-Questions)
 - [Exam Tips](Exam-Tips)

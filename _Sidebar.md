@@ -7,7 +7,7 @@
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 
 **Setup & Tools**
-- [System Requirements](System-Requirements)
+- [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
 - [VirtualBox Setup](VirtualBox-Setup)
 - [Proxmox Setup](Proxmox-Setup)
 - [Lab Topology](Lab-Topology)

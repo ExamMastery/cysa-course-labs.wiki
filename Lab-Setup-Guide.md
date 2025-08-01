@@ -9,7 +9,7 @@ We provide instructional videos for **VirtualBox** and **Proxmox** setups.
 - CPU: 4 cores minimum
 - RAM: 8 GB minimum
 - Disk: 100 GB free space
-- Host OS: Windows / Linux / macOS
+- Host OS: Windows / Linux / macOS / Proxmox Linux Hypervisor
 
 ---
 

@@ -6,6 +6,8 @@
 - [Course Overview](Course-Overview)
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 
+**Helpful Website Documentation Pages**
+
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
 - [VirtualBox Setup](VirtualBox-Setup)

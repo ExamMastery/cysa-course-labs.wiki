@@ -9,7 +9,7 @@
 
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
-- [Lab Setup](lab)
+- [Lab Setup Guide](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
 - [Lab Topology](Lab-Topology)
 
 **Labs**

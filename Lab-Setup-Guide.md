@@ -1,7 +1,7 @@
 #  Lab Setup Guide
 
 To follow the labs, you need a **virtualized environment**.  
-We provide instructions for **VirtualBox** and **Proxmox** setups.
+We provide instructional videos for **VirtualBox** and **Proxmox** setups.
 
 ---
 

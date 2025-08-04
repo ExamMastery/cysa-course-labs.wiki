@@ -566,5 +566,5 @@ This documentation is available under the [MIT License](LICENSE). Feel free to u
 ---
 
 *Last updated: August 2025*  
-*Maintainer: [Your GitHub Username]*  
+*Maintainer: ExamMastery*  
 *Version: 1.0*

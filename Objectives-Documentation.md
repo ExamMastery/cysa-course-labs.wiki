@@ -1,43 +1,4 @@
-`<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 25.2.4.3 (Windows)"/>
-	<style type="text/css">
-		@page { size: 8.5in 11in; margin: 0.79in }
-		th p { font-weight: bold; orphans: 0; text-align: center; widows: 0; background: transparent }
-		td p { orphans: 0; widows: 0; background: transparent }
-		pre { background: transparent }
-		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		pre.cjk { font-size: 10pt; font-family: "NSimSun", monospace }
-		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
-		h4 { margin-top: 0.08in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h4.western { font-family: "Liberation Serif", serif; font-weight: bold; font-size: 12pt }
-		h4.cjk { font-size: 12pt; font-family: "NSimSun"; font-weight: bold }
-		h4.ctl { font-family: "Arial"; font-size: 12pt; font-weight: bold }
-		h3 { margin-top: 0.1in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h3.western { font-family: "Liberation Serif", serif; font-weight: bold; font-size: 14pt }
-		h3.cjk { font-size: 14pt; font-family: "NSimSun"; font-weight: bold }
-		h3.ctl { font-family: "Arial"; font-size: 14pt; font-weight: bold }
-		h2 { margin-top: 0.14in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h2.western { font-family: "Liberation Serif", serif; font-weight: bold; font-size: 18pt }
-		h2.cjk { font-size: 18pt; font-family: "NSimSun"; font-weight: bold }
-		h2.ctl { font-family: "Arial"; font-size: 18pt; font-weight: bold }
-		h1 { margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
-		h1.western { font-family: "Liberation Serif", serif; font-weight: bold; font-size: 24pt }
-		h1.cjk { font-size: 24pt; font-family: "NSimSun"; font-weight: bold }
-		h1.ctl { font-family: "Arial"; font-size: 24pt; font-weight: bold }
-		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
-		em { font-style: italic }
-		code.western { font-family: "Liberation Mono", monospace }
-		code.cjk { font-family: "NSimSun", monospace }
-		code.ctl { font-family: "Liberation Mono", monospace }
-		strong { font-weight: bold }
-		a:link { color: #000080; text-decoration: underline }
-	</style>
-</head>
-<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">
-Cybersecurity Analysis Frameworks</h1>
+<h1>Cybersecurity Analysis Frameworks</h1>
 <p>A comprehensive guide to understanding and applying key
 cybersecurity analysis frameworks for threat intelligence, incident
 response, and defensive planning.</p>
@@ -1265,8 +1226,8 @@ Contribution Guidelines
     • Update table of contents if needed 
 
 License
-This documentation is available under the [MIT License](http://license/). Feel free to use, modify, and distribute with proper attribution.
+This documentation is available under the [MIT License](License). Feel free to use, modify, and distribute with proper attribution.
 
 Last updated: August 2025
-Maintainer: [Your GitHub Username]
-Version: 1.0`
+Maintainer: ExamMastery
+Version: 1.0

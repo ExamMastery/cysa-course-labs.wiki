@@ -561,7 +561,7 @@ This wiki is a living document. To contribute:
 
 ## License
 
-This documentation is available under the [MIT License](License). Feel free to use, modify, and distribute with proper attribution.
+This documentation is available under the [MIT License](https://github.com/ExamMastery/cysa-course-labs/blob/main/LICENSE). Feel free to use, modify, and distribute with proper attribution.
 
 ---
 

@@ -24,6 +24,7 @@ Central hub for CompTIA CySA+ (CS0-003) certification study materials and object
 - [2.4 Validation Testing](./domain2/validation-testing.md) - Verification of fixes
 
 ### Domain 3: Incident Response and Forensics (20%)
+- [Cybersecurity Analysis Frameworks](cybersecurityframeworks)
 - [3.1 Incident Response Process](./domain3/ir-process.md) - NIST IR framework implementation
 - [3.2 Digital Forensics](./domain3/digital-forensics.md) - Evidence collection and analysis
 - [3.3 Communication](./domain3/communication.md) - Stakeholder reporting and documentation

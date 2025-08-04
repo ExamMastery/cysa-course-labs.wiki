@@ -800,8 +800,7 @@ attribution.</p>
 <hr/>
 
 <p><em>Last updated: August 2025</em><br/>
-<em>Maintainer: [Your
-GitHub Username]</em><br/>
+<em>Maintainer: ExamMastery</em><br/>
 <em>Version: 1.0</em></p>
 <p style="line-height: 100%; margin-bottom: 0in"><br/>
 

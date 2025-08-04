@@ -8,6 +8,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - **✅ Video 1.1: Introduction to Log Ingestion** (12 min)
   - *Content*: Conceptual overview, diagrams, architecture drawings
   - *Visuals*: PowerPoint/slides, network diagrams, flowcharts
+  - [Depth](LogIngestionIntro)
 
 - **✅ Video 1.2: Agent-Based vs Agentless Collection** (15 min)
   - *Content*: Comparison charts, pros/cons, decision matrix

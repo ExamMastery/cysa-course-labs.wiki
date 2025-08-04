@@ -6,7 +6,7 @@
 - [Course Overview](Course-Overview)
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 - [Other Website Documentation Pages](edsfsf)
-- [Documentation based on key objectives in cybersecurity](Objectives Documentation)
+- [Documentation based on key objectives in cybersecurity](ObjectivesDocumentation)
 
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)

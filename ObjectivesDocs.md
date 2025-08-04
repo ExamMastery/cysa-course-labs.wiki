@@ -12,6 +12,7 @@ Central hub for CompTIA CySA+ (CS0-003) certification study materials and object
 ##  Domain Objectives
 
 ### Domain 1: Security Operations (33%)
+- [1.1  Log ingestion, Time synchronization, Logging levels](1.1-Log ingestion,-Time-synchronization,-Logging-levels)
 - [1.1 Threat Intelligence](./domain1/threat-intelligence.md) - Sources, collection, and analysis
 - [1.2 Vulnerability Management](./domain1/vulnerability-management.md) - Assessment and remediation processes
 - [1.3 Incident Response](./domain1/incident-response.md) - IR lifecycle and procedures

@@ -15,6 +15,8 @@ This is your **hub for all lab documentation, setup guides, and extra resources*
 
 [Labs Index](Labs-Index)
 
+[Help with my course](course)
+
 [FAQ & Troubleshooting](FAQ)
 
 ---

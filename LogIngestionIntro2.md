@@ -1,8 +1,6 @@
 Logingestion,Time synchronization,Logging levels
 
 # Video 1.3: Agent-Based vs Agentless Log Ingestion - Core Concepts
-*Duration: 10-12 minutes*
-
 ---
 
 ## What We'll Cover

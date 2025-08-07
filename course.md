@@ -12,6 +12,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Depth](LogIngestionIntro2)
   - [Depth](LogIngestionIntro3)
   - [Depth](LogIngestionIntro4)
+  - [Depth](LogIngestionIntro5)
 
 - **✅ Video 1.2: Agent-Based vs Agentless Collection** (15 min)
   - *Content*: Comparison charts, pros/cons, decision matrix

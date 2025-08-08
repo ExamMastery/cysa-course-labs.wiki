@@ -13,7 +13,9 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Depth](LogIngestionIntro3)
   - [Depth](LogIngestionIntro4)
   - [Depth](LogIngestionIntro5)
-  - [Depth](LogIngestionIntro6)
+  - [Depth graphana loki cloud](LogIngestionIntro6)
+  - [Depth fluentd and implementation with code](LogIngestionIntro7)
+  - [Depth syslog tradional methods and implementation](LogIngestionIntro8)
 
 
 - **✅ Video 1.2: Agent-Based vs Agentless Collection** (15 min)

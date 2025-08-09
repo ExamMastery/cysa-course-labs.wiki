@@ -15,7 +15,14 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Depth](LogIngestionIntro5)
   - [Depth graphana loki cloud](LogIngestionIntro6)
   - [Depth fluentd and implementation with code](LogIngestionIntro7)
-  - [Depth syslog tradional methods and implementation](LogIngestionIntro8)
+  - [Depth syslog traditional methods and implementation](LogIngestionIntro8)
+  - [Depth Cloud Logging Services](LogIngestionIntro9)
+  - [Depth Open Source vs Commercial - cost analysis](LogIngestionIntro10)
+  - [Depth Log security and compliance](LogIngestionIntro11)
+  - [performance tuning and optimization](LogIngestionIntro12)
+  - [Monitoring Monitoring Meta-logging](LogIngestionIntro13)
+  - [Container Logging Patterns](LogIngestionIntro14)
+
 
 
 - **✅ Video 1.2: Agent-Based vs Agentless Collection** (15 min)

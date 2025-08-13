@@ -22,6 +22,8 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [performance tuning and optimization](LogIngestionIntro12)
   - [Monitoring Monitoring Meta-logging](LogIngestionIntro13)
   - [Container Logging Patterns](LogIngestionIntro14)
+  - [23 - Troubleshooting Common Issues](LogIngestionIntro15)
+  - [24 - Building Your Log Strategy Roadmap](LogIngestionIntro16)
 
 
 

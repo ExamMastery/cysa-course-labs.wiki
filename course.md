@@ -4,8 +4,7 @@
 
 These videos can be created with just presentation slides, diagrams, and screen annotations:
 
-### Module 1: Log Ingestion Fundamentals
-- **✅ Video 1.1: Introduction to Log Ingestion** (12 min)
+### Overveiw of everthing
   - *Content*: Conceptual overview, diagrams, architecture drawings
   - *Visuals*: PowerPoint/slides, network diagrams, flowcharts
   - [Depth](LogIngestionIntro)
@@ -25,7 +24,10 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [23 - Troubleshooting Common Issues](LogIngestionIntro15)
   - [24 - Building Your Log Strategy Roadmap](LogIngestionIntro16)
 
-
+### Module 1: Log Ingestion Fundamentals
+- **✅ Video 1.1: Introduction to Log Ingestion** (12 min)
+  - *Content*: Conceptual overview, diagrams, architecture drawings
+  - *Visuals*: PowerPoint/slides, network diagrams, flowcharts
 
 - **✅ Video 1.2: Agent-Based vs Agentless Collection** (15 min)
   - *Content*: Comparison charts, pros/cons, decision matrix

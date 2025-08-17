@@ -22,7 +22,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [23 - Troubleshooting Common Issues](LogIngestionIntro15)
   - [24 - Building Your Log Strategy Roadmap](LogIngestionIntro16)
   - [Threat Intelligence Fundamentals](LogIngestionIntro17)
-  - [ma](LogIngestionIntro18)
+  - [IOCs vs TTPs](LogIngestionIntro18)
   - [ma](LogIngestionIntro19)
   - [ma](LogIngestionIntro20)
   - [ma](LogIngestionIntro21)

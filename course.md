@@ -21,7 +21,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Container Logging Patterns](LogIngestionIntro14)
   - [23 - Troubleshooting Common Issues](LogIngestionIntro15)
   - [24 - Building Your Log Strategy Roadmap](LogIngestionIntro16)
-  - [ma](LogIngestionIntro17)
+  - [Threat Intelligence Fundamentals](LogIngestionIntro17)
   - [ma](LogIngestionIntro18)
   - [ma](LogIngestionIntro19)
   - [ma](LogIngestionIntro20)

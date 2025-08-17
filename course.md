@@ -7,7 +7,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
 ### Overveiw of everthing
   - [Introduction to Log Ingestion](LogIngestionIntro)
   - [Video 1.3: Agent-Based vs Agentless Log Ingestion - Core Concepts](LogIngestionIntro2)
-  - [Depth](LogIngestionIntro3)
+  - [Video 1.4: Deep Dive Log Ingestion Comparison & Decision Framework](LogIngestionIntro3)
   - [Depth](LogIngestionIntro4)
   - [Depth](LogIngestionIntro5)
   - [Depth graphana loki cloud](LogIngestionIntro6)

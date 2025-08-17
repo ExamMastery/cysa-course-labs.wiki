@@ -31,6 +31,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Threat Feed Integration](LogIngestionIntro24)
   - [Network Traffic Analysis Fundamentals](LogIngestionIntro25)
   - [Wireshark for CySA+](LogIngestionIntro26)
+  - [Network Anomaly Detection](LogIngestionIntro27)
   - [Network Anomaly Detection](LogIngestionIntro28)
   - [DNS Analysis & Threat Detection](LogIngestionIntro29)
   - [Email Security Analysis](LogIngestionIntro30)

@@ -6,7 +6,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
 
 ### Overveiw of everthing
   - [Introduction to Log Ingestion](LogIngestionIntro)
-  - [Depth](LogIngestionIntro2)
+  - [Video 1.3: Agent-Based vs Agentless Log Ingestion - Core Concepts](LogIngestionIntro2)
   - [Depth](LogIngestionIntro3)
   - [Depth](LogIngestionIntro4)
   - [Depth](LogIngestionIntro5)

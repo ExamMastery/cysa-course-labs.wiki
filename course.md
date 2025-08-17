@@ -5,7 +5,7 @@
 These videos can be created with just presentation slides, diagrams, and screen annotations:
 
 ### Overveiw of everthing
-  - [Depth](LogIngestionIntro)
+  - [Introduction to Log Ingestion](LogIngestionIntro)
   - [Depth](LogIngestionIntro2)
   - [Depth](LogIngestionIntro3)
   - [Depth](LogIngestionIntro4)

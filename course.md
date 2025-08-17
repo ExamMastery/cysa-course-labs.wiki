@@ -5,8 +5,6 @@
 These videos can be created with just presentation slides, diagrams, and screen annotations:
 
 ### Overveiw of everthing
-  - *Content*: Conceptual overview, diagrams, architecture drawings
-  - *Visuals*: PowerPoint/slides, network diagrams, flowcharts
   - [Depth](LogIngestionIntro)
   - [Depth](LogIngestionIntro2)
   - [Depth](LogIngestionIntro3)

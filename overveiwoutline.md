@@ -32,25 +32,26 @@
 
 ## Section 3: Threat Intelligence & Detection Methods 8
 
-- [ ] 🧠 Threat Intelligence Fundamentals CySA+ Types & Sources 📊
-- [ ] 🎯 IOCs vs TTPs CySA+ Detection Methodology Comparison 🔍
-- [ ] ⚖️ Signature vs Behavioral Detection CySA+ Methods Analysis 🛡️
-- [ ] 🔎 Threat Hunting Basics CySA+ Proactive Security Analysis 🎯
-- [ ] 🗺️ MITRE ATT&CK Framework CySA+ Threat Mapping Essentials 📋
-- [ ] ⚡ Kill Chain Analysis CySA+ Cyber Attack Lifecycle 🔄
-- [ ] ❌ False Positive Management CySA+ Detection Rule Tuning ⚙️
-- [ ] 🔄 Threat Feed Integration CySA+ Automated Intelligence 📡
+- [x] 🧠 Threat Intelligence Fundamentals CySA+ Types & Sources 📊
+- [x] 🎯 IOCs vs TTPs CySA+ Detection Methodology Comparison 🔍
+- [x] ⚖️ Signature vs Behavioral Detection CySA+ Methods Analysis 🛡️
+- [x] 🔎 Threat Hunting Basics CySA+ Proactive Security Analysis 🎯
+- [x] 🗺️ MITRE ATT&CK Framework CySA+ Threat Mapping Essentials 📋
+- [x] ⚡ Kill Chain Analysis CySA+ Cyber Attack Lifecycle 🔄
+- [x] ❌ False Positive Management CySA+ Detection Rule Tuning ⚙️
+- [x] 🔄 Threat Feed Integration CySA+ Automated Intelligence 📡
 
-## Section 4: Network Traffic Analysis 8
+## Section 4: Network Traffic Analysis 9
 
-- [ ] 🌐 Network Traffic Analysis Fundamentals CySA+ Packet Inspection 📦
-- [ ] 🦈 Wireshark for CySA+ Essential Network Analysis Tools 🔧
-- [ ] 📈 Network Anomaly Detection CySA+ Baseline vs Suspicious Activity 📊
-- [ ] 🌍 DNS Analysis & Threat Detection CySA+ Malicious Domain ID 🔍
-- [ ] 📧 Email Security Analysis CySA+ Phishing & Malware Detection 🛡️
-- [ ] 🌐 Web Traffic Analysis CySA+ HTTP/HTTPS Threat Patterns 🔒
-- [ ] 📊 Network Flow Analysis CySA+ NetFlow & sFlow Techniques 📈
+- [x] 🌐 Network Traffic Analysis Fundamentals CySA+ Packet Inspection 📦
+- [x] 🦈 Wireshark for CySA+ Essential Network Analysis Tools 🔧
+- [x] 📈 Network Anomaly Detection CySA+ Baseline vs Suspicious Activity 📊
+- [x] 🌍 DNS Analysis & Threat Detection CySA+ Malicious Domain ID 🔍
+- [x] 📧 Email Security Analysis CySA+ Phishing & Malware Detection 🛡️
+- [x] 🌐 Web Traffic Analysis CySA+ HTTP/HTTPS Threat Patterns 🔒
+- [x] 📊 Network Flow Analysis CySA+ NetFlow & sFlow Techniques 📈
 - [ ] 🚨 Intrusion Detection Systems CySA+ IDS Configuration & Tuning ⚙️
+- [ ] 🛡️ Intrusion Prevention Systems CySA+ IPS Deployment & Management 🚫
 
 ## Section 5: Host-Based Analysis 8
 
@@ -227,7 +228,7 @@
 
 ## Progress Summary
 
-**Total Videos: 146**
+**Total Videos: 147**
 
-- [ ] **Videos Completed: 0/146**
+- [ ] **Videos Completed: 0/147**
 - [ ] **Course Progress: 0%**

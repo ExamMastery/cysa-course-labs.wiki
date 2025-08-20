@@ -8,6 +8,7 @@
 - [Other Website Documentation Pages](edsfsf)
 - [Documentation based on key objectives in cybersecurity](ObjectivesDocs)
 - [Help with my course](course)
+
 **Setup & Tools**
 - [System Requirements](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)
 - [Lab Setup Guide](https://github.com/ExamMastery/cysa-course-labs/wiki/Lab-Setup-Guide)

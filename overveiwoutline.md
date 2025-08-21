@@ -50,8 +50,8 @@
 - [x] 📧 Email Security Analysis CySA+ Phishing & Malware Detection 🛡️
 - [x] 🌐 Web Traffic Analysis CySA+ HTTP/HTTPS Threat Patterns 🔒
 - [x] 📊 Network Flow Analysis CySA+ NetFlow & sFlow Techniques 📈
-- [ ] 🚨 Intrusion Detection Systems CySA+ IDS Configuration & Tuning ⚙️
-- [ ] 🛡️ Intrusion Prevention Systems CySA+ IPS Deployment & Management 🚫
+- [x] 🚨 Intrusion Detection Systems CySA+ IDS Configuration & Tuning ⚙️
+- [x] 🛡️ Intrusion Prevention Systems CySA+ IPS Deployment & Management 🚫
 
 ## Section 5: Host-Based Analysis 8
 

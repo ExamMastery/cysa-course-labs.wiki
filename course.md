@@ -37,6 +37,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Web Traffic Analysis](LogIngestionIntro30)
   - [Network Flow Analysis](LogIngestionIntro31)
   - [Intrusion Detection Systems (IDS)](LogIngestionIntro32)
+  - [Intrusion Prevention Systems (IDS)](LogIngestionIntro3200)
   - [Host-Based Analysis Fundamentals](LogIngestionIntro33)
   - [Process Analysis & Malware Detection](LogIngestionIntro34)
   - [Registry Analysis](LogIngestionIntro35)

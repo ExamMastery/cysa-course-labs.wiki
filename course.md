@@ -64,8 +64,21 @@ These videos can be created with just presentation slides, diagrams, and screen 
   - [Cloud Forensics Challenges | CySA+ AWS/Azure Investigation](LogIngestionIntro58)
   - [Containment Strategies | CySA+ Threat Isolation Techniques](LogIngestionIntro59)
   - [Eradication & Recovery | CySA+ System Restoration](LogIngestionIntro60)
-  - [ma](LogIngestionIntro60)
-  - [ma](LogIngestionIntro60)
+  - [Timeline Analysis | CySA+ Event Reconstruction](LogIngestionIntro61)
+  - [Malware Analysis Basics | CySA+ Static vs Dynamic Analysis](LogIngestionIntro62)
+  - [Forensics Tools Overview | CySA+ Autopsy, FTK, EnCase](LogIngestionIntro63)
+  - [Post-Incident Activities | CySA+ Lessons Learned & Improvement](LogIngestionIntro64)
+  - [IR Tabletop Exercises | CySA+ Scenario-Based Training](LogIngestionIntro65)
+  - [ma](LogIngestionIntro66)
+  - [ma](LogIngestionIntro67)
+  - [ma](LogIngestionIntro68)
+  - [ma](LogIngestionIntro69)
+  - [ma](LogIngestionIntro70)
+  - [ma](LogIngestionIntro62)
+  - [ma](LogIngestionIntro62)
+  - [ma](LogIngestionIntro62)
+  - [ma](LogIngestionIntro62)
+
 
 ### Module 1: Log Ingestion Fundamentals
 - **✅ Video 1.1: Introduction to Log Ingestion** (12 min)

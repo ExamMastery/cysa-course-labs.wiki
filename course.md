@@ -140,12 +140,33 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - [True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques](True/FalsePositiveManagement|CySA+Domain2.3-ValidationTechniques) 
 - [Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management](PatchTesting&Rollback|CySA+Domain2.4-ChangeManagement)
 
-
-
 ## Section 13: Advanced Threat Analysis Frameworks
-- [](LogIngestionIntro62)
-- [](LogIngestionIntro62)
-- [](LogIngestionIntro62)
+- [MITRE ATT&CK Implementation](#mitre-attck-implementation)
+- [Diamond Model Analysis](#diamond-model-analysis)
+- [Cyber Kill Chain Deep Dive](#cyber-kill-chain-deep-dive)
+- [OSSTMM Security Testing](#osstmm-security-testing)
+
+## Section 14: Investigation & Evidence Handling
+- [IOC Collection & Analysis](#ioc-collection--analysis)
+- [Chain of Custody Procedures](#chain-of-custody-procedures)
+- [Data Preservation Techniques](#data-preservation-techniques)
+- [Incident Scoping & Impact](#incident-scoping--impact)
+- [System Re-imaging Procedures](#system-re-imaging-procedures)
+
+## Section 15: Incident Response Program Management
+- [IR Playbook Development](#ir-playbook-development)
+- [Tabletop Exercise Design](#tabletop-exercise-design)
+- [Business Continuity Integration](#business-continuity-integration)
+
+## Section 16: Metrics, Reporting & Communication
+- [Vulnerability Metrics & KPIs](#vulnerability-metrics--kpis)
+- [Executive Reporting](#executive-reporting)
+- [MTTD/MTTR Optimization](#mttdmttr-optimization)
+- [Stakeholder Communication](#stakeholder-communication)
+- [Legal & Regulatory Reporting](#legal--regulatory-reporting)
+- [Public Relations & Media](#public-relations--media)
+- [Root Cause Analysis](#root-cause-analysis)
+- [Lessons Learned Programs](#lessons-learned-programs)
 
 
 ### Module 1: Log Ingestion Fundamentals

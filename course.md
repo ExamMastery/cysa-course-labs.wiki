@@ -131,7 +131,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - [Debugger Usage | CySA+ Domain 2.2 - GDB & Immunity Debugger](LogIngestionIntro62)
 - [Cloud Assessment Tools | CySA+ Domain 2.2 - Scout Suite, Prowler, Pacu](LogIngestionIntro62)
 ## Section 12: Risk Assessment & Prioritization
-- [ 📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈](📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈)
+- [ 📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈]( CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery )
 - [⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯 ](⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯)
 - [💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️ ](💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️)
 - [ 🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘](🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘)

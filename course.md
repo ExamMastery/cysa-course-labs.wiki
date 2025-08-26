@@ -135,7 +135,7 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - [CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery ](CVSSDeepDive|CySA+Domain2.3-ScoringSystemMastery)
 - [Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated](RiskContextAnalysis|CySA+Domain2.3-InternalvsExternalvsIsolated) 
 - [Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis](ExploitabilityAssessment|CySA+Domain2.3-WeaponizationAnalysis)
-- [Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling](Zero-DayVulnerabilityManagement|CySA+Domain2.3-Unknown Threat Handling) 
+- [Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling](Zero-DayVulnerabilityManagement|CySA+Domain2.3-UnknownThreatHandling) 
 - [Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization](AssetValueAssessment|CySA+Domain2.3-BusinessImpactPrioritization)
 - [True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques](True/FalsePositiveManagement|CySA+Domain2.3-ValidationTechniques) 
 - [Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management](PatchTesting&Rollback|CySA+Domain2.4-ChangeManagement)

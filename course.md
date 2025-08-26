@@ -131,13 +131,17 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - [Debugger Usage | CySA+ Domain 2.2 - GDB & Immunity Debugger](LogIngestionIntro62)
 - [Cloud Assessment Tools | CySA+ Domain 2.2 - Scout Suite, Prowler, Pacu](LogIngestionIntro62)
 ## Section 12: Risk Assessment & Prioritization
-- [ 📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈]( CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery )
-- [⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯 ](⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯)
-- [💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️ ](💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️)
-- [ 🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘](🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘)
-- [🏢 Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization 💰 ](🏢 Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization 💰)
-- [ ✅ True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques ✔️](✅ True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques ✔️)
-- [ 🔄 Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management 🛠️](🔄 Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management 🛠️)
+
+- [CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery ](CVSSDeepDive|CySA+Domain2.3-ScoringSystemMastery)
+- [Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated](RiskContextAnalysis|CySA+Domain2.3-InternalvsExternalvsIsolated) 
+- [Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis](ExploitabilityAssessment|CySA+Domain2.3-WeaponizationAnalysis)
+- [Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling](Zero-DayVulnerabilityManagement|CySA+Domain2.3-Unknown Threat Handling) 
+- [Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization](AssetValueAssessment|CySA+Domain2.3-BusinessImpactPrioritization)
+- [True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques](True/FalsePositiveManagement|CySA+Domain2.3-ValidationTechniques) 
+- [Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management](PatchTesting&Rollback|CySA+Domain2.4-ChangeManagement)
+
+
+
 ## Section 13: Advanced Threat Analysis Frameworks
 - [](LogIngestionIntro62)
 - [](LogIngestionIntro62)

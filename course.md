@@ -129,7 +129,16 @@ These videos can be created with just presentation slides, diagrams, and screen 
 - [ZAP (Zed Attack Proxy) | CySA+ Domain 2.2 - Open Source Web Testing](LogIngestionIntro62)
 - [Nikto Web Scanner | CySA+ Domain 2.2 - Web Vulnerability Discovery](LogIngestionIntro62)
 - [Debugger Usage | CySA+ Domain 2.2 - GDB & Immunity Debugger](LogIngestionIntro62)
-- [](LogIngestionIntro62)
+- [Cloud Assessment Tools | CySA+ Domain 2.2 - Scout Suite, Prowler, Pacu](LogIngestionIntro62)
+## Section 12: Risk Assessment & Prioritization
+- [ 📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈](📊 CVSS Deep Dive | CySA+ Domain 2.3 - Scoring System Mastery 📈)
+- [⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯 ](⚖️ Risk Context Analysis | CySA+ Domain 2.3 - Internal vs External vs Isolated 🎯)
+- [💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️ ](💣 Exploitability Assessment | CySA+ Domain 2.3 - Weaponization Analysis ⚔️)
+- [ 🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘](🚨 Zero-Day Vulnerability Management | CySA+ Domain 2.3 - Unknown Threat Handling 🆘)
+- [🏢 Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization 💰 ](🏢 Asset Value Assessment | CySA+ Domain 2.3 - Business Impact Prioritization 💰)
+- [ ✅ True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques ✔️](✅ True/False Positive Management | CySA+ Domain 2.3 - Validation Techniques ✔️)
+- [ 🔄 Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management 🛠️](🔄 Patch Testing & Rollback | CySA+ Domain 2.4 - Change Management 🛠️)
+## Section 13: Advanced Threat Analysis Frameworks
 - [](LogIngestionIntro62)
 - [](LogIngestionIntro62)
 - [](LogIngestionIntro62)
